@@ -3,6 +3,15 @@
 All notable changes to the SAFE21 website are documented here.
 One numbered entry per task.
 
+## [96] — Footer: "Listino servizi" link
+
+**Date:** 2026-12-09
+**Status:** Delivered and live
+
+Footer, Servizi column, all 29 pages: "Sicurezza Electrum" (it pointed to
+the home) replaced by "Listino servizi" -> servizi.html, as in the menu.
+EN "Price list" (index.html footer.s3, FOOTER_EN in tools/menu.py).
+
 ## [95] — Servizi: note on one line, stylesheet version
 
 **Date:** 2026-12-09

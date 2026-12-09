@@ -131,7 +131,7 @@ FOOTER_EN = [
     ("Sicurezza Bitcoin, self-custody ed eredità — con le tue chiavi sempre nelle tue mani.",
      "Bitcoin security, self-custody and inheritance — with your keys always in your hands."),
     ("Servizi", "Services"), ("Assistenza Bitcoin", "Bitcoin support"), ("Corsi Bitcoin", "Bitcoin courses"),
-    ("Sicurezza Electrum", "Electrum security"), ("Eredità", "Inheritance"), ("Plugin Àncòra", "Àncòra plugin"),
+    ("Listino servizi", "Price list"), ("Eredità", "Inheritance"), ("Plugin Àncòra", "Àncòra plugin"),
     ("Pagamenti", "Payments"), ("Partner", "Partners"), ("BAL Protocol ↗", "BAL Protocol ↗"),
     ("Pago in Bitcoin ↗", "Pago in Bitcoin ↗"), ("Contatti", "Contact"), ("Chi siamo", "About us"),
     ("Apri un ticket ↗", "Open a ticket ↗"), ("Codice open source ↗", "Open-source code ↗"), ("Chiave PGP", "PGP key"),
