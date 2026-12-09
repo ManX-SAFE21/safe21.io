@@ -145,5 +145,5 @@
 .sv-eur b { font-weight: 400; }
 .sv-eur[hidden] { display: none; }
 .sv-card .btn { align-self: flex-start; }
-.co-band .sv-note { margin-top: 26px; font-size: 14.5px; color: var(--muted); }
+.co-band .sv-note { max-width: none; margin-top: 26px; font-size: 14.5px; color: var(--muted); }
 @media (max-width: 760px) { .sv-list { grid-template-columns: 1fr; } }

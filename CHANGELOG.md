@@ -3,6 +3,17 @@
 All notable changes to the SAFE21 website are documented here.
 One numbered entry per task.
 
+## [95] — Servizi: note on one line, stylesheet version
+
+**Date:** 2026-12-09
+**Status:** Delivered and live
+
+- The note under the price list wrapped at 760px (the `.co-band p` limit):
+  `.sv-note` now uses the full width (one line on a wide screen).
+- `corsi.css?v=95` in the four pages that load it: the owner's browser kept
+  the old file and showed "a partire da" beside the price. Raise the number
+  when corsi.css changes.
+
 ## [94] — Servizi: "a partire da" above each price
 
 **Date:** 2026-12-09
