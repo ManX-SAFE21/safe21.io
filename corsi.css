@@ -137,6 +137,7 @@
 .sv-card h3 { margin: 6px 0 0; font-size: 19px; color: var(--light); }
 .sv-card p { margin: 0; flex: 1; font-size: 15.5px; line-height: 1.6; color: var(--muted); }
 .sv-price { margin: 10px 0 6px; line-height: 1.1; }
+.sv-from { display: block; margin-bottom: 2px; font-size: 15px; color: var(--muted); }
 .sv-price strong { font: 700 46px 'Space Grotesk', sans-serif; color: var(--orange); }
 .sv-price > span { font: 400 18px 'Space Mono', monospace; color: var(--orange); }
 .sv-btc { display: block; margin-top: 10px; font: 400 16px 'Space Mono', monospace; color: var(--light); }

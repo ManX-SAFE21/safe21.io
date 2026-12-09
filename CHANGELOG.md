@@ -3,6 +3,15 @@
 All notable changes to the SAFE21 website are documented here.
 One numbered entry per task.
 
+## [94] — Servizi: "a partire da" above each price
+
+**Date:** 2026-12-09
+**Status:** Delivered and live
+
+Owner: prices are starting prices. Small "a partire da" (EN "starting from")
+above each sats price, `.sv-from` in corsi.css. Note under the list unchanged
+(owner said no to a longer one).
+
 ## [93] — Price list page in satoshi (servizi.html), IT/EN
 
 **Date:** 2026-12-09
