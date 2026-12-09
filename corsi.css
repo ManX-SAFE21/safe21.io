@@ -127,3 +127,22 @@
 .li-seven article:last-child .co-ico { grid-row: span 2; }
 .li-seven article:last-child h3 { margin: 2px 0 6px; }
 @media (max-width: 620px) { .li-src { flex-direction: column; align-items: flex-start; } }
+
+/* ============================================================
+   servizi.html — price list. Price big in sats (orange); under it
+   the BTC amount and the euro amount (filled in by the page script).
+   ============================================================ */
+.sv-list { display: grid; grid-template-columns: repeat(2, 1fr); gap: 22px; }
+.sv-card { display: flex; flex-direction: column; gap: 12px; padding: 28px; border: 1px solid var(--line); border-radius: 16px; background: var(--panel); }
+.sv-card h3 { margin: 6px 0 0; font-size: 19px; color: var(--light); }
+.sv-card p { margin: 0; flex: 1; font-size: 15.5px; line-height: 1.6; color: var(--muted); }
+.sv-price { margin: 10px 0 6px; line-height: 1.1; }
+.sv-price strong { font: 700 46px 'Space Grotesk', sans-serif; color: var(--orange); }
+.sv-price > span { font: 400 18px 'Space Mono', monospace; color: var(--orange); }
+.sv-btc { display: block; margin-top: 10px; font: 400 16px 'Space Mono', monospace; color: var(--light); }
+.sv-eur { display: block; margin-top: 4px; font-size: 15px; color: var(--muted); }
+.sv-eur b { font-weight: 400; }
+.sv-eur[hidden] { display: none; }
+.sv-card .btn { align-self: flex-start; }
+.co-band .sv-note { margin-top: 26px; font-size: 14.5px; color: var(--muted); }
+@media (max-width: 760px) { .sv-list { grid-template-columns: 1fr; } }

@@ -48,7 +48,7 @@ EXPECTED = {
 }
 
 # Pages that are not blog articles and so have no byline/eyebrow/article body.
-NON_ARTICLE = {'index.html', 'blog.html', 'ancora.html', 'strumenti.html', 'schei.html', 'chisiamo.html', 'corsi.html', 'liberta.html', '404.html'}
+NON_ARTICLE = {'index.html', 'blog.html', 'ancora.html', 'strumenti.html', 'schei.html', 'chisiamo.html', 'corsi.html', 'liberta.html', 'servizi.html', '404.html'}
 
 # Pages kept out of search engines on purpose (<meta robots noindex>): no
 # canonical, no JSON-LD, no description, not in the sitemap. 404.html is what

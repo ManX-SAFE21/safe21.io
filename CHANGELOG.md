@@ -3,6 +3,23 @@
 All notable changes to the SAFE21 website are documented here.
 One numbered entry per task.
 
+## [93] — Price list page in satoshi (servizi.html), IT/EN
+
+**Date:** 2026-12-09
+**Status:** Delivered and live
+
+Owner: a price list of the most requested services, prices set in satoshi.
+- New `servizi.html`: two services (Cassaforte asset digitali Electrum
+  100.000 sats, cold wallet 250.000 sats). Price big in sats; under it the BTC
+  amount (fixed) and the euro amount, computed in the browser from the
+  mempool.space BTC/EUR rate (hidden if the rate does not arrive). No VAT
+  (owner's tax regime). "Richiedi" opens a mail to info@safe21.io.
+- `sv-*` styles in corsi.css. Menu: "Sicurezza Electrum" (it pointed to the
+  home) replaced by "Listino servizi". Page in sitemap and NON_ARTICLE.
+- Card icons from Bitcoin Icons (bitcoinicons.com, MIT, noted in the page):
+  safe; cold wallet = safe + snowflake. Owner: hand-drawn icons too poor,
+  other site icons may move to these sets later, one section at a time.
+
 ## [92] — SEO: clean addresses, a real 404 page, share image
 
 **Date:** 2026-11-27

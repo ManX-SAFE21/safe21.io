@@ -34,7 +34,7 @@ ICONS = {
     # Servizi
     "svc1": '<path d="M4 14v-2a8 8 0 0 1 16 0v2"/><rect x="3" y="13" width="4" height="6" rx="1.5"/><rect x="17" y="13" width="4" height="6" rx="1.5"/>',
     "svc2": '<path d="M2 9l10-5 10 5-10 5z"/><path d="M6 11v5c2.5 2 9.5 2 12 0v-5"/>',
-    "svc3": '<path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/><path d="M9 12l2 2 4-4"/>',
+    "svc3": '<path d="M3 12V4h8l10 10-8 8z"/><circle cx="7.5" cy="8.5" r="1.5"/>',
     "svc4": '<circle cx="8" cy="7" r="2.6"/><circle cx="16.5" cy="10" r="2"/><path d="M3 20c0-3 2.2-5.5 5-5.5s5 2.5 5 5.5"/><path d="M13 20c.3-2.3 1.7-3.8 3.5-3.8S19.7 17.7 20 20"/>',
     "svc5": '<rect x="3" y="6" width="18" height="12" rx="2"/><path d="M3 10h18M7 15h4"/>',
     # Strumenti
@@ -74,8 +74,8 @@ SERVIZI = [
      "Bitcoin support", "One-to-one help on wallets and security"),
     ("svc2", "corsi.html", "C", "Corsi Bitcoin", "Online e di persona",
      "Bitcoin courses", "Online and in person"),
-    ("svc3", "index.html#services", "E", "Sicurezza Electrum", "Wallet, 2FA, cold storage",
-     "Electrum security", "Wallets, 2FA, cold storage"),
+    ("svc3", "servizi.html", "S", "Listino servizi", "I prezzi, in satoshi",
+     "Price list", "Our prices, in satoshi"),
     ("svc4", "index.html#inheritance", "₿", "Eredità Bitcoin", "Il piano per i tuoi eredi",
      "Bitcoin inheritance", "The plan for your heirs"),
     ("svc5", "index.html#payments", "€", "Pagamenti in Bitcoin", "Con Pago in Bitcoin",
@@ -271,7 +271,7 @@ def current_of(name):
         return "strumenti"
     if base.startswith("blog"):
         return "blog"
-    if base == "corsi.html":
+    if base in ("corsi.html", "servizi.html"):
         return "servizi"
     if base in ("chisiamo.html", "liberta.html"):
         return "chisiamo"
