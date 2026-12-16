@@ -3,6 +3,16 @@
 All notable changes to the SAFE21 website are documented here.
 One numbered entry per task.
 
+## [97] — Schȅi: "solo bitcoin ed eredità"
+
+**Date:** 2026-12-16
+**Status:** Committed, not yet pushed
+
+schei.html, section Sicurezza: new last item "Fa solo due cose: bitcoin ed
+eredità" (no Lightning, no swaps, no expert features; who needs them uses
+Electrum). Owner: Schȅi must stay a super-solid wallet, only bitcoin and
+inheritance.
+
 ## [96] — Footer: "Listino servizi" link
 
 **Date:** 2026-12-09
