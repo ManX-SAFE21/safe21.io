@@ -6,7 +6,7 @@ One numbered entry per task.
 ## [97] — Schȅi: "solo bitcoin ed eredità"
 
 **Date:** 2026-12-16
-**Status:** Committed, not yet pushed
+**Status:** Delivered and live (commit `b81d4ff`, pushed to `main`)
 
 schei.html, section Sicurezza: new last item "Fa solo due cose: bitcoin ed
 eredità" (no Lightning, no swaps, no expert features; who needs them uses
