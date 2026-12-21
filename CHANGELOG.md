@@ -3,6 +3,20 @@
 All notable changes to the SAFE21 website are documented here.
 One numbered entry per task.
 
+## [98] — Blog: "Bitcoin, moneta della libertà: cosa significa per chi vive in Italia"
+
+**Date:** 2026-12-21
+**Status:** Delivered and live
+
+Owner: an article from the HRF "Bitcoin for Nonprofits" page, without
+repeating liberta.html, plus inheritance with Àncòra / Schȅi (children or a
+charity that accepts bitcoin; no named charity, no political movement).
+- New `blog-moneta-liberta-italia.html`: four freedoms, each with a "Da fare"
+  box, "La libertà anche dopo di noi", sources. Own words, guide cited.
+- New images `copertina-moneta-liberta-italia.webp` (cover, og:image) and
+  `eredita-dopo-di-noi.webp` (inheritance scheme), icons from Bitcoin Icons.
+- Card + JSON-LD in blog.html, sitemap.
+
 ## [97] — Schȅi: "solo bitcoin ed eredità"
 
 **Date:** 2026-12-16
